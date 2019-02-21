@@ -1,5 +1,5 @@
 # Introduction
-Keyfile Corporation was one of the companies back in the 1990's that sold document management software. They are long defunct, but their website is available on wayback.org (http://www.keyfile.com). One of the things they sold was:
+Keyfile Corporation was one of the companies back in the 1990's that sold document management software. They are long defunct, but their website is available on wayback.org ([http://www.keyfile.com](https://web.archive.org/web/20180806111914/http://keyfile.com/)). One of the things they sold was:
 
 > Keyfile Document Management and Workflow Software lets you handle many different forms of information: paper, fax, e-mail, word processor files, scanned photographs -- even voice and video -- more efficiently and cost effectively. Create workflows that determine -- and monitor in real time -- how documents are created, updated, reviewed and used.
 
