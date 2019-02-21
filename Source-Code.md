@@ -2,6 +2,9 @@ As previously stated, the source code consists of a ruby library file (kf_decode
 
 [Celluloid](https://github.com/celluloid/celluloid/wiki) is used throughout to make the code multi-threaded. However this feature is mostly used in the utilities to allow extraction of thousands of files at high speed——taking full advantage of a multi-core architecture.
 
+***
+
+# Files and Objects
 What follows is a brief description of the key ruby files/objects in the library:
 
 **kf_decoder.rb**
