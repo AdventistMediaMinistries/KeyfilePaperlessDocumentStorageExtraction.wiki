@@ -12,8 +12,7 @@ This project is a customer-specific reverse engineering of the Keyfile database.
 The project consists of a ruby gem, a handful of ruby utilities, and a library of code the utilities use, and which could form the building blocks for additional extractions. In addition, an edited version of the development log is provided for additional background.
 
 # Utilities
-**Prerequisites**
-For ideal performance, a recent version of jRuby is recommended. jRuby is capable of true multithreading, and when dealing with millions of files, performance is an issue. While the software should work under your stock ruby, unless you're dealing with a very small database, any extraction of data will take forever. For example, on a particular dataset, system ruby took 8+ hours. jRuby took less than 3.
+**Prerequisites:** For ideal performance, a recent version of jRuby is recommended. jRuby is capable of true multithreading, and when dealing with millions of files, performance is an issue. While the software should work under your stock ruby, unless you're dealing with a very small database, any extraction of data will take forever. For example, on a particular dataset, system ruby took 8+ hours. jRuby took less than 3.
 
 ### diff
 > use to subtract one index file from another
@@ -37,4 +36,4 @@ For ideal performance, a recent version of jRuby is recommended. jRuby is capabl
 
 
 # Source Code
- 
+Click for a high-level description of the source code and it's objects.
