@@ -36,4 +36,4 @@ The project consists of a ruby gem, a handful of ruby utilities, and a library o
 
 
 # Source Code
-Click for a high-level description of the source code and it's objects.
+Click for [a high-level description of the source code](https://github.com/AdventistMediaMinistries/KeyfilePaperlessDocumentStorageExtraction/wiki/Source-Code) and it's objects.
