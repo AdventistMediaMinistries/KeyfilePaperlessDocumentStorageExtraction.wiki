@@ -1,4 +1,4 @@
-The Keyfile database consists of a simple folder structure as follows:
+The Keyfile database consists of a simple folder structure similar to what follows:
 
 ![Folder view](https://i.ibb.co/VMCQvjj/folder.png)
 
