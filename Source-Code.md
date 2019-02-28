@@ -27,7 +27,7 @@ calls the appropriate sub-type to complete the decoding once the kob file type i
 Defines the Meta object, which understands how to decode and manipulate metadata kob files.
 
 **node.rb**
-Defines the Node object, which is a library of code that creates a tree of objects in memory representing all the data referenced by a particular metadata file. 
+Defines the Node object, which is a library of code that creates a tree of objects in memory representing all the data referenced by a particular metadata file. Node.rb uses recursion and can blow up if the tree it's trying to decode is too large.
 
 **search.rb**
 Defines the Search object, used to create a list of occurrences of a particular byte pattern in a kob file. Used to generate an index of references within a metadata file for example.
